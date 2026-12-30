@@ -1,0 +1,17 @@
+# Python runtime/build artifacts
+__pycache__/
+*.py[cod]
+*.log
+
+# Local build output
+/build/
+/release/TouhouTrainer.exe
+/release/TouhouTrainer-portable-win64.zip
+
+# Local virtual environments and editor/OS state
+.venv/
+venv/
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
