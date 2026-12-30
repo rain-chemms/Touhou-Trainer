@@ -2,7 +2,7 @@
 
 一个面向 Windows 的东方 Project 13 部整数作的实时内存修改器。它读取并修改正在运行的游戏进程内存，提供伤害、移速和机体射速（含子机）倍率。程序不修改游戏文件，也不包含任何游戏数据。
 
-![界面截图](../images/screenshot.png)
+![界面截图](../images/screenshots/screenshot.zh-Hans.png)
 
 ## 支持作品
 

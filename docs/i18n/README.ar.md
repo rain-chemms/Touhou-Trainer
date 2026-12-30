@@ -2,7 +2,7 @@
 
 أداة سطح مكتب لنظام Windows مخصصة لـ 13 لعبة رئيسية من سلسلة Touhou Project. تقرأ ذاكرة اللعبة الحية وتعدّلها، وتوفّر مضاعِفات اختيارية للضرر وسرعة الحركة ومعدل الطلقات/الإطلاق أثناء التشغيل. لا تعدّل ملفات اللعبة ولا تحتوي على أي بيانات من اللعبة.
 
-![Interface screenshot](../images/screenshot.png)
+![Interface screenshot](../images/screenshots/screenshot.ar.png)
 
 ## الألعاب المدعومة
 

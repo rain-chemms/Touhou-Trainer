@@ -2,7 +2,7 @@
 
 用於 13 款東方 Project 正傳作品的 Windows 桌面修改器。會讀取並修改執行中的遊戲記憶體，並提供選用的執行期傷害、移動速度與射速倍率。程式不會修改遊戲檔案，也不包含任何遊戲資料。
 
-![介面截圖](../images/screenshot.png)
+![介面截圖](../images/screenshots/screenshot.zh-Hant.png)
 
 ## 支援的遊戲
 

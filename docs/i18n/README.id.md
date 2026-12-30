@@ -5,7 +5,7 @@ membaca dan mengubah memori game yang sedang berjalan secara langsung serta
 menyediakan pengali kerusakan, kecepatan gerak, dan laju tembakan yang opsional
 saat runtime. Trainer tidak mengubah berkas game dan tidak berisi data game.
 
-![Interface screenshot](../images/screenshot.png)
+![Interface screenshot](../images/screenshots/screenshot.id.png)
 
 ## Game yang didukung
 

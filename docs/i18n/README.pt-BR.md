@@ -5,7 +5,7 @@ Project. Lê e modifica a memória do jogo em tempo real e oferece multiplicador
 opcionais de dano, velocidade de movimento e cadência de tiro durante a execução.
 Não modifica os arquivos do jogo e não contém dados do jogo.
 
-![Interface screenshot](../images/screenshot.png)
+![Interface screenshot](../images/screenshots/screenshot.pt-BR.png)
 
 ## Jogos compatíveis
 

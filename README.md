@@ -6,6 +6,9 @@
 
 ![界面截图](docs/images/screenshot.png)
 
+默认展示简体中文界面。每份本地化 README 都使用对应语言的程序截图，也可在
+[语言索引](docs/i18n/README.md) 中直接查看全部 18 种语言截图。
+
 ## 本地化 README
 
 [简体中文](docs/i18n/README.zh-Hans.md) · [繁體中文](docs/i18n/README.zh-Hant.md) · [日本語](docs/i18n/README.ja.md) · [English](docs/i18n/README.en.md) · [한국어](docs/i18n/README.ko.md) · [العربية](docs/i18n/README.ar.md) · [Français](docs/i18n/README.fr.md) · [Deutsch](docs/i18n/README.de.md) · [Español](docs/i18n/README.es.md) · [Русский](docs/i18n/README.ru.md) · [Italiano](docs/i18n/README.it.md) · [Bahasa Indonesia](docs/i18n/README.id.md) · [Tiếng Việt](docs/i18n/README.vi.md) · [Português (Brasil)](docs/i18n/README.pt-BR.md) · [ไทย](docs/i18n/README.th.md) · [Polski](docs/i18n/README.pl.md) · [Nederlands](docs/i18n/README.nl.md) · [Türkçe](docs/i18n/README.tr.md)
@@ -66,7 +69,9 @@ Touhou Trainer/
 ├─ release/使用说明.txt       # 最终用户说明；构建脚本会更新其中的 exe 哈希
 ├─ docs/
 │  ├─ AI_HANDOFF.md          # AI 接续项目时的详细注意事项
-│  ├─ images/screenshot.png  # 本 README 使用的界面截图
+│  ├─ images/
+│  │  ├─ screenshot.png      # 本 README 使用的简体中文截图
+│  │  └─ screenshots/        # 18 种语言的程序截图
 │  └─ i18n/README*.md        # 18 种语言的 README
 ├─ AGENTS.md                 # AI 代理入口规则
 ├─ README.md                 # 本文件

@@ -6,7 +6,7 @@ chạy, đồng thời cung cấp các hệ số tùy chọn khi chạy cho sát
 di chuyển và tốc độ bắn. Chương trình không sửa đổi tệp trò chơi và không chứa
 dữ liệu trò chơi.
 
-![Interface screenshot](../images/screenshot.png)
+![Interface screenshot](../images/screenshots/screenshot.vi.png)
 
 ## Trò chơi được hỗ trợ
 

@@ -5,7 +5,7 @@ verändert den Arbeitsspeicher des laufenden Spiels und bietet optionale
 Laufzeit-Multiplikatoren für Schaden, Bewegungsgeschwindigkeit und Schussrate.
 Er verändert keine Spieldateien und enthält keine Spieldaten.
 
-![Interface screenshot](../images/screenshot.png)
+![Interface screenshot](../images/screenshots/screenshot.de.png)
 
 ## Unterstützte Spiele
 

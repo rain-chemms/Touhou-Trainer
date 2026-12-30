@@ -6,7 +6,7 @@ des multiplicateurs à l'exécution pour les dégâts, la vitesse de déplacemen
 la cadence de tir (tir principal et options). Il ne modifie pas les fichiers du
 jeu et ne contient aucune donnée du jeu.
 
-![Interface screenshot](../images/screenshot.png)
+![Interface screenshot](../images/screenshots/screenshot.fr.png)
 
 ## Jeux pris en charge
 

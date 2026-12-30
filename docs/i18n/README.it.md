@@ -6,7 +6,7 @@ moltiplicatori facoltativi applicati a runtime per i danni, la velocità di
 movimento e la cadenza di fuoco (tiro principale e opzioni). Non modifica i file
 di gioco e non contiene dati di gioco.
 
-![Interface screenshot](../images/screenshot.png)
+![Interface screenshot](../images/screenshots/screenshot.it.png)
 
 ## Giochi supportati
 

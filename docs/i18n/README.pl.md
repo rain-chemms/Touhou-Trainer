@@ -5,7 +5,7 @@ Project. Odczytuje i modyfikuje pamięć działającej gry oraz oferuje opcjonal
 mnożniki obrażeń, prędkości ruchu i szybkostrzelności działające w czasie
 działania. Nie modyfikuje plików gry i nie zawiera danych z gry.
 
-![Interface screenshot](../images/screenshot.png)
+![Interface screenshot](../images/screenshots/screenshot.pl.png)
 
 ## Obsługiwane gry
 

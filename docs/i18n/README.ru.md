@@ -5,7 +5,7 @@
 скорости перемещения и скорострельности, действующие во время работы. Он не
 изменяет файлы игры и не содержит игровых данных.
 
-![Interface screenshot](../images/screenshot.png)
+![Interface screenshot](../images/screenshots/screenshot.ru.png)
 
 ## Поддерживаемые игры
 

@@ -2,7 +2,7 @@
 
 13 ana Touhou Project oyunu için bir Windows masaüstü eğitmeni. Canlı oyun belleğini okur ve düzenler; isteğe bağlı olarak çalışma zamanında hasar, hareket hızı ve atış/ateş hızı çarpanları sağlar. Oyun dosyalarını değiştirmez ve herhangi bir oyun verisi içermez.
 
-![Interface screenshot](../images/screenshot.png)
+![Interface screenshot](../images/screenshots/screenshot.tr.png)
 
 ## Desteklenen oyunlar
 

@@ -4,7 +4,7 @@
 게임 메모리를 읽고 수정하며, 선택적으로 런타임 데미지·이동 속도·연사 배율을
 제공합니다. 게임 파일을 수정하지 않으며 게임 데이터를 포함하지 않습니다.
 
-![Interface screenshot](../images/screenshot.png)
+![Interface screenshot](../images/screenshots/screenshot.ko.png)
 
 ## 지원 게임
 

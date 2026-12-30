@@ -5,7 +5,7 @@ en bewerkt het geheugen van het draaiende spel en biedt optionele
 runtimevermenigvuldigers voor schade, bewegingssnelheid en vuursnelheid. Hij
 wijzigt geen spelbestanden en bevat geen spelgegevens.
 
-![Interface screenshot](../images/screenshot.png)
+![Interface screenshot](../images/screenshots/screenshot.nl.png)
 
 ## Ondersteunde spellen
 

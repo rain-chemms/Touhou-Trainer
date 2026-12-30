@@ -5,7 +5,7 @@ live game memory and provides optional runtime damage, movement-speed and
 shot/fire-rate multipliers. It does not modify game files and contains no game
 data.
 
-![Interface screenshot](../images/screenshot.png)
+![Interface screenshot](../images/screenshots/screenshot.en.png)
 
 ## Supported games
 

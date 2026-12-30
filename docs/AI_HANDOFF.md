@@ -33,6 +33,7 @@ Touhou Trainer/
 ├─ docs/
 │  ├─ AI_HANDOFF.md
 │  ├─ images/screenshot.png
+│  ├─ images/screenshots/   # 18 种语言的程序截图
 │  └─ i18n/README*.md
 ├─ AGENTS.md
 ├─ README.md
@@ -100,6 +101,7 @@ Touhou Trainer/
 - 新增语言可能有长文本；当前窗口 1080×1000，长语言使用 9pt 紧凑字体。增加更长语言时要检查宽度、换行和日志区高度。
 - 阿拉伯语形状连接正常，但整体布局仍是 LTR；若要做完整 RTL，需要镜像列顺序、pack 方向、对齐和滚动条位置，目前未实现。
 - `ScrollDropdown` 会在打开时给 root 绑一个 `<Button-1>` 用来点击外部关闭，关闭/销毁时解绑；修改语言控件时保持这一清理逻辑，避免重建界面后残留绑定。
+- `docs/images/screenshot.png` 是主 README 使用的简体中文截图；`docs/images/screenshots/screenshot.<code>.png` 是 18 种语言的程序截图，每份 `docs/i18n/README.<code>.md` 引用自己语言的截图。改动界面布局或新增语言后要同步重截对应截图；截图应使用运行中的 GUI，并确保窗口尺寸、语言和状态一致。
 
 ### 3.5 DPI
 

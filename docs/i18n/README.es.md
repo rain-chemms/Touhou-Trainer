@@ -6,7 +6,7 @@ multiplicadores opcionales de daño, velocidad de movimiento y cadencia de tiro
 durante la ejecución. No modifica los archivos del juego ni contiene datos del
 juego.
 
-![Interface screenshot](../images/screenshot.png)
+![Interface screenshot](../images/screenshots/screenshot.es.png)
 
 ## Juegos compatibles
 

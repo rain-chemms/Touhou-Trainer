@@ -5,7 +5,7 @@
 ความเร็วการเคลื่อนที่ และอัตราการยิงแบบเลือกใช้ได้ในระหว่างการทำงาน
 ไม่แก้ไขไฟล์เกมและไม่มีข้อมูลเกมอยู่ภายใน
 
-![Interface screenshot](../images/screenshot.png)
+![Interface screenshot](../images/screenshots/screenshot.th.png)
 
 ## เกมที่รองรับ
 

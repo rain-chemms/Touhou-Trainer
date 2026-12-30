@@ -5,7 +5,7 @@
 オプション）の倍率を実行時に変更できます。ゲームファイルは変更せず、ゲーム
 データも含みません。
 
-![Interface screenshot](../images/screenshot.png)
+![Interface screenshot](../images/screenshots/screenshot.ja.png)
 
 ## 対応作品
 
